@@ -6,7 +6,7 @@ Wildfires are highly unpredictable and are influenced by a combination of enviro
 This repository contains the complete data science workflow—from Exploratory Data Analysis (EDA) and Regression Modeling to a deployed interactive web application for live risk prediction.
 
 ## 🔗 Live Web Application
-👉 **[Click here to try the live Forest Fire Risk Predictor]([Insert your Streamlit App URL here])**
+https://forest-lab-analysis-lvrsuvuvb8tqxxybm4znwz.streamlit.app/
 
 ## 📊 Dataset
 The project uses the **[Forest Fires Dataset](https://archive.ics.uci.edu/dataset/162/forest+fires)** from the UCI Machine Learning Repository.
